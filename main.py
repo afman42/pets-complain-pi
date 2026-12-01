@@ -1,4 +1,7 @@
-"""Write the deterministic Pets Complain entry."""
+"""Write the deterministic Pets Complain entry.
+
+Require 1–140 characters before writing the UTF-8 line without a trailing newline.
+"""
 
 import os
 
